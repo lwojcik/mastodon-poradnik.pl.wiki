@@ -1,6 +1,6 @@
 Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 
-## Aplikacje webowe
+## WWW
 
 * [Elk](https://elk.zone/)
 * [Mangan dla Mastodon i Pleroma](https://dub.sh/mangan)
@@ -8,14 +8,14 @@ Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 * [Phanpy](https://phanpy.social/)
 * [Semaphore](https://semaphore.social/)
 
-## Aplikacje Android
+## Android
 
 * [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
 * [Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - oficjalna
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky)
 * [Tusky Nighly](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky.test) - wersja testowa, umożliwia wczesny dostęp do nowych funkcji, ale może być niestabilna
 
-## Aplikacje iOS
+## iOS
 
 * [Mastodon for iPhone and iPad](https://apps.apple.com/us/app/mastodon-for-iphone-and-ipad/id1571998974) - oficjalna
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
