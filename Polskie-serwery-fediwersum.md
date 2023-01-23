@@ -1,4 +1,4 @@
-## Polskie serwery Mastodona
+## Mastodon
 
 ### Tematyczne
 
@@ -7,6 +7,6 @@
 * [social.puczat.pl](https://social.puczat.pl/) - część internetowych usług oferowanych przez Internetową Społeczność "Piękny Umysł" - [web.puczat.pl/wp/o-nas](https://web.puczat.pl/wp/o-nas/)
 * [spojnik.works](https://spojnik.works/) - serwer Stowarzyszenia Spójnik, którego celem jest integracja środowisk lewicowych. Zapraszamy wszystkie osoby, którym bliskie są idee wolności, równości, siostrzeństwa i sprawiedliwości społecznej
 
-## Polskie serwery innych projektów w fediwersum
+## Inne projekty fediwersum
 
 W trakcie tworzenia
