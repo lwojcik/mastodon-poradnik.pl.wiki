@@ -1,3 +1,5 @@
+Alfabetyczna lista linków do polskich serwerów Mastodona oraz innych projektów, które dogadują się z Mastodonem.
+
 ## Mastodon
 
 ### Ogólnodostępne
