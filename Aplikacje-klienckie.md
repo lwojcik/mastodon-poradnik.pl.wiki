@@ -9,6 +9,7 @@ W trakcie tworzenia
 * [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
 * [Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - oficjalna
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky)
+* [Tusky Nighly](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky.test) - wersja testowa, umożliwia wczesny dostęp do nowych funkcji, ale może być niestabilna
 
 ## Aplikacje iOS
 
