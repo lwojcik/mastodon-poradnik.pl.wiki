@@ -18,5 +18,6 @@ Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 ## iOS
 
 * [Mastodon for iPhone and iPad](https://apps.apple.com/us/app/mastodon-for-iphone-and-ipad/id1571998974) - oficjalna
+* [Metatext](https://apps.apple.com/us/app/metatext/id1523996615)
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
