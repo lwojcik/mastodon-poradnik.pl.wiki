@@ -44,8 +44,6 @@ https://masto.ai/@melsaywhat@mstdn.games/109717925462065234 (sprawdzić odpowied
 
 https://sethgoldstein.me/fediverse-resources/
 
-https://journa.host/ (serwer Mastodona dla dziennikarzy)
-
 https://glitch.com/~mastodon-embeds
 
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/ - o self-hostowaniu Mastodona
