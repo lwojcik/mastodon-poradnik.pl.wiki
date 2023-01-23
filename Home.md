@@ -1,6 +1,6 @@
 Tutaj znajdują się różne luźne zasoby, które z jakiegoś powodu nie weszły do poradnika, ale mogą być użyteczne dla innych lub stanowić bazę dla przyszłych aktualizacji.
 
-Wiki jest w stanie "w wiecznej budowie" i chyba tak zostanie. :)
+Wiki jest w stanie "w wiecznej budowie" i nie oszukujmy się - raczej tak zostanie. :)
 
 ## Lista stron
 
