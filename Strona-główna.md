@@ -1,1 +1,0 @@
-Tutaj znajdują się różne luźne zasoby, które z jakiegoś powodu nie weszły do poradnika, ale mogą być użyteczne.
