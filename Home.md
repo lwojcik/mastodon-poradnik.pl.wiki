@@ -1,1 +1,1 @@
-Welcome to the Mastodon-Poradnik wiki!
+Tutaj znajdują się różne luźne zasoby, które z jakiegoś powodu nie weszły do poradnika, ale mogą być użyteczne dla innych lub stanowić bazę dla przyszłych aktualizacji.
