@@ -4,6 +4,12 @@ W trakcie tworzenia
 
 ## Aplikacje Android
 
-W trakcie tworzenia
+* [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
+* [Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - oficjalna
+* [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky)
 
 ## Aplikacje iOS
+
+* [Mastodon for iPhone and iPad](https://apps.apple.com/us/app/mastodon-for-iphone-and-ipad/id1571998974) - oficjalna
+* [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
+* [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
