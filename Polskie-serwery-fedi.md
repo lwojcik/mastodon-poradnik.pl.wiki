@@ -1,6 +1,6 @@
 ## Mastodon
 
-### Ogólnotematyczne
+### Ogólnodostępne
 
 * [101010.pl](https://101010.pl/)
 * [mastodon.com.pl](https://mastodon.com.pl/)
