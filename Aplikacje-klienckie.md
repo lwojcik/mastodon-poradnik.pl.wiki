@@ -2,7 +2,11 @@ Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 
 ## Aplikacje webowe
 
-W trakcie tworzenia
+* [Elk](https://elk.zone/)
+* [Mangan dla Mastodon i Pleroma](https://dub.sh/mangan)
+* [Mastodeck](https://mastodeck.com/)
+* [Phanpy](https://phanpy.social/)
+* [Semaphore](https://semaphore.social/)
 
 ## Aplikacje Android
 
