@@ -1,5 +1,7 @@
 Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 
+Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://joinmastodon.org/apps)
+
 ## WWW
 
 * [Elk](https://elk.zone/)
