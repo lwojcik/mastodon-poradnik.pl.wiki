@@ -12,10 +12,10 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 
 ## Android
 
+* [Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - oficjalna
 * [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
 * [Jerboa for Lemmy](https://play.google.com/store/apps/details?id=com.jerboa) - Lemmy
 * [lemmur](https://play.google.com/store/apps/details?id=com.krawieck.lemmur) - Lemmy
-* [Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - oficjalna
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky)
 * [Tusky Nighly](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky.test) - wersja testowa, umożliwia wczesny dostęp do nowych funkcji, ale może być niestabilna
 
