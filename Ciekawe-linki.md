@@ -36,8 +36,6 @@ https://layer8.space/@chillicampari/109338200920862672
 
 https://chriswere.wales/links#mastodon
 
-https://mastodeck.com/about
-
 https://itbiznes.pl/poradnik/mastodon/
 
 https://fba.ryona.agency/?domain=101010.pl (przykład, dlaczego jednak wybór serwera ma znaczenie)
