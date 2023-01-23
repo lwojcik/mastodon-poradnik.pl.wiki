@@ -28,8 +28,6 @@ https://toot.cat/@arjache/109633249015910861
 
 https://famichiki.jp/@stopthatgirl7/109640914870681822
 
-https://emojos.in/
-
 https://nolanlawson.com/2023/01/09/retiring-pinafore/ (Pinafore jest wspomniany w treści poradnika, być może ważne)
 
 https://layer8.space/@chillicampari/109338200920862672
