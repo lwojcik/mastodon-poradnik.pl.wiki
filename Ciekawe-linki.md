@@ -50,4 +50,4 @@ https://journa.host/ (serwer Mastodona dla dziennikarzy)
 
 https://glitch.com/~mastodon-embeds
 
-https://botsin.space/@PleaseCaption
+https://bobiko.blog/2022/11/mastodon-mam-i-ja/ - o self-hostowaniu Mastodona
