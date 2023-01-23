@@ -1,4 +1,4 @@
-Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy
+Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 
 ## Aplikacje webowe
 
