@@ -1,5 +1,7 @@
 Tutaj znajdują się różne luźne zasoby, które z jakiegoś powodu nie weszły do poradnika, ale mogą być użyteczne dla innych lub stanowić bazę dla przyszłych aktualizacji.
 
+Wiki jest w stanie "w wiecznej budowie" i chyba tak zostanie. :)
+
 ## Lista stron
 
 * [Aplikacje klienckie](https://github.com/lwojcik/Mastodon-Poradnik/wiki/Aplikacje-klienckie) - lista aplikacji obsługujących Mastodona na różnych platformach
