@@ -7,7 +7,7 @@
 * [mastodon.pl](https://mastodon.pl/)
 * [pol.social](https://mastodon.pl/)
 
-### Tematyczne
+### Tematyczne / regionalne
 
 * [0x3c.pl](https://0x3c.pl) - przystań dla hakerów, mejkerów, i wszelkiej maści kreatywnych i technicznych osób z okolic Trójmiasta
 * [dadalo.pl](https://dadalo.pl/) - ekologia, sztuka, technologia, muzyka, lifestyle, hobby
