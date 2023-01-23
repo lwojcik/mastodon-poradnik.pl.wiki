@@ -1,6 +1,6 @@
 Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 
-## WWW
+## Dla przeglądarki
 
 * [Elk](https://elk.zone/)
 * [Mangan dla Mastodon i Pleroma](https://dub.sh/mangan)
