@@ -36,11 +36,11 @@ https://chriswere.wales/links#mastodon
 
 https://itbiznes.pl/poradnik/mastodon/
 
-httxs://fba[.]ryona[.]agency/?domain=101010.pl (przykład, dlaczego jednak wybór serwera ma znaczenie. Link jest z mocno "szarej" strefy fedi i raczej nie do użycia bezpośrednio w poradniku)
-
 https://masto.ai/@melsaywhat@mstdn.games/109717925462065234 (sprawdzić odpowiedź na to pytanie, może uzupełnić poradnik o to)
 
 https://sethgoldstein.me/fediverse-resources/
+
+https://fediverse.pl/
 
 https://glitch.com/~mastodon-embeds
 
