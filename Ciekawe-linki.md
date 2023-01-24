@@ -47,3 +47,5 @@ https://glitch.com/~mastodon-embeds
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/ - o self-hostowaniu Mastodona
 
 https://cathode.church/fedi-scraper-counter.html
+
+https://cdevroe.com/2023/01/24/help-mastodon
