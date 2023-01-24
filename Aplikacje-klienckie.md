@@ -22,6 +22,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 ## iOS
 
 * [Mastodon for iPhone and iPad](https://apps.apple.com/us/app/mastodon-for-iphone-and-ipad/id1571998974) - oficjalna
+* [Ivory](https://apps.apple.com/us/app/ivory-for-mastodon-by-tapbots/id6444602274)
 * [Metatext](https://apps.apple.com/us/app/metatext/id1523996615)
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
