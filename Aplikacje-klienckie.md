@@ -6,7 +6,8 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 
 * [Elk](https://elk.zone/)
 * [Mangan dla Mastodon i Pleroma](https://dub.sh/mangan)
-* [Mastodeck](https://mastodeck.com/)
+* [MastoDeck](https://mastodeck.com/)
+* [MastoPlus](https://mastoplus.com/)
 * [Phanpy](https://phanpy.social/)
 * [Semaphore](https://semaphore.social/)
 * [TheDesk](https://app.thedesk.top/)
