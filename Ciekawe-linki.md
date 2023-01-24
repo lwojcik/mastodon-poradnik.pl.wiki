@@ -45,3 +45,5 @@ https://fediverse.pl/
 https://glitch.com/~mastodon-embeds
 
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/ - o self-hostowaniu Mastodona
+
+https://cathode.church/fedi-scraper-counter.html
