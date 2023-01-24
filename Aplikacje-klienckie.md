@@ -9,6 +9,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [Mastodeck](https://mastodeck.com/)
 * [Phanpy](https://phanpy.social/)
 * [Semaphore](https://semaphore.social/)
+* [TheDesk](https://app.thedesk.top/)
 
 ## Android
 
