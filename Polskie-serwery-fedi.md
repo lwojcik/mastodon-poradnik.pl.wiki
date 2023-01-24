@@ -8,7 +8,7 @@ Alfabetyczna lista linków do polskich serwerów Mastodona oraz innych projektó
 * [dadalo.pl](https://dadalo.pl/)
 * [mastodon.com.pl](https://mastodon.com.pl/)
 * [mastodon.pl](https://mastodon.pl/)
-* [pol.social](https://mastodon.pl/)
+* [pol.social](https://pol.social/)
 
 ### Tematyczne / regionalne
 
