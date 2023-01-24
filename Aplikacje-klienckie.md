@@ -27,3 +27,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [Metatext](https://apps.apple.com/us/app/metatext/id1523996615)
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
+
+Desktop
+
+* [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
