@@ -17,6 +17,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
 * [Jerboa for Lemmy](https://play.google.com/store/apps/details?id=com.jerboa) - Lemmy
 * [lemmur](https://play.google.com/store/apps/details?id=com.krawieck.lemmur) - Lemmy
+* [MissRirica](https://play.google.com/store/apps/details?id=space.riinswork.missririca) - Misskey, Calckey
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky)
 * [Tusky Nighly](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky.test) - wersja testowa, umożliwia wczesny dostęp do nowych funkcji, ale może być niestabilna
 
@@ -25,6 +26,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [Mastodon for iPhone and iPad](https://apps.apple.com/us/app/mastodon-for-iphone-and-ipad/id1571998974) - oficjalna
 * [Ivory for Mastodon by Tapbots](https://apps.apple.com/us/app/ivory-for-mastodon-by-tapbots/id6444602274)
 * [Metatext](https://apps.apple.com/us/app/metatext/id1523996615)
+* [MissRirica](https://apps.apple.com/app/missririca/id1659214999) - Misskey, Calckey
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
 
