@@ -30,6 +30,6 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
 
-Desktop
+## Desktop
 
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
