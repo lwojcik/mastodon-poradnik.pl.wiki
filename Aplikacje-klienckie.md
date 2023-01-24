@@ -18,7 +18,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [Jerboa for Lemmy](https://play.google.com/store/apps/details?id=com.jerboa) - Lemmy
 * [lemmur](https://play.google.com/store/apps/details?id=com.krawieck.lemmur) - Lemmy
 * [MissRirica](https://play.google.com/store/apps/details?id=space.riinswork.missririca) - Misskey, Calckey
-* [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky)
+* [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - działa także z Pixelfedem i pewnie wszystkim innym, co implementuje API zgodne z Mastodonem 
 * [Tusky Nighly](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky.test) - wersja testowa, umożliwia wczesny dostęp do nowych funkcji, ale może być niestabilna
 
 ## iOS
