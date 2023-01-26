@@ -36,6 +36,9 @@ https://ansuz.sooke.bc.ca/entry/335
 
 https://layer8.space/@chillicampari/109338200920862672
 
+https://libranet.de/display/0b6b25a8-5563-d13d-c400-78f039709591
+
+https://www.w3.org/TR/2016/WD-activitypub-20160128/
 
 ## Nieposortowane
 
