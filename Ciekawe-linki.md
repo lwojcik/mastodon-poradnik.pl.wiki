@@ -12,6 +12,8 @@ https://www.damianwajer.com/blog/fediverse-social-media/
 
 https://itbiznes.pl/poradnik/mastodon/
 
+https://blog.tomaszdunia.pl/mastodon/
+
 https://sethgoldstein.me/fediverse-resources/
 
 https://famichiki.jp/@stopthatgirl7/109640914870681822
