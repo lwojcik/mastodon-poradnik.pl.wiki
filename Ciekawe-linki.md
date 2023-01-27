@@ -14,6 +14,8 @@ https://itbiznes.pl/poradnik/mastodon/ + video: https://www.youtube.com/watch?v=
 
 https://blog.tomaszdunia.pl/mastodon/
 
+https://www.youtube.com/watch?v=-RMIpjjdiwA
+
 https://sethgoldstein.me/fediverse-resources/
 
 https://famichiki.jp/@stopthatgirl7/109640914870681822
