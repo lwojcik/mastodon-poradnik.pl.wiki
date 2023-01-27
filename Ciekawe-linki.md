@@ -10,7 +10,7 @@ https://fediverse.pl/
 
 https://www.damianwajer.com/blog/fediverse-social-media/
 
-https://itbiznes.pl/poradnik/mastodon/
+https://itbiznes.pl/poradnik/mastodon/ + video: https://www.youtube.com/watch?v=vTnRPuD4p50
 
 https://blog.tomaszdunia.pl/mastodon/
 
