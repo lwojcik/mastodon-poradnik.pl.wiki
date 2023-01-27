@@ -1,4 +1,4 @@
-Tutaj znajdują się różne luźne zasoby, które z jakiegoś powodu nie weszły do poradnika, ale mogą być użyteczne dla innych lub stanowić bazę dla przyszłych aktualizacji.
+Tutaj znajdują się różne luźne zasoby, które z jakiegoś powodu nie weszły do [poradnika o Mastodonie](https://mastodon-poradnik.pl), ale mogą być użyteczne dla innych lub stanowić bazę dla przyszłych aktualizacji.
 
 Wiki jest w stanie "w wiecznej budowie" i nie oszukujmy się - raczej tak zostanie. :)
 
