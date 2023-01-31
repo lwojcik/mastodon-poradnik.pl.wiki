@@ -20,6 +20,8 @@ https://sethgoldstein.me/fediverse-resources/
 
 https://famichiki.jp/@stopthatgirl7/109640914870681822
 
+https://info.mstdn.games/
+
 ## Hostowanie / Administracja
 
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/
