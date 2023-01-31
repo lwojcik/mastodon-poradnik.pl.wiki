@@ -77,3 +77,5 @@ https://glitch.com/~mastodon-embeds
 https://cathode.church/fedi-scraper-counter.html
 
 https://cdevroe.com/2023/01/24/help-mastodon
+
+https://github.com/hueyy/awesome-mastodon
