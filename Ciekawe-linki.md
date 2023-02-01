@@ -14,6 +14,8 @@ https://itbiznes.pl/poradnik/mastodon/ + video: https://www.youtube.com/watch?v=
 
 https://blog.tomaszdunia.pl/mastodon/
 
+https://hello.dadalo.pl/
+
 https://www.youtube.com/watch?v=-RMIpjjdiwA
 
 https://sethgoldstein.me/fediverse-resources/
@@ -79,3 +81,5 @@ https://cathode.church/fedi-scraper-counter.html
 https://cdevroe.com/2023/01/24/help-mastodon
 
 https://github.com/hueyy/awesome-mastodon
+
+https://fedi.garden/
