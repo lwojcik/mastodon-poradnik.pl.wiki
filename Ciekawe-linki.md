@@ -83,3 +83,5 @@ https://cdevroe.com/2023/01/24/help-mastodon
 https://github.com/hueyy/awesome-mastodon
 
 https://fedi.garden/
+
+https://carlschwan.eu/2020/12/29/adding-comments-to-your-static-blog-with-mastodon/
