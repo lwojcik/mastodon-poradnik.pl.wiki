@@ -21,6 +21,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [Megalodon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.sk&hl=en&gl=US)
 * [MissRirica](https://play.google.com/store/apps/details?id=space.riinswork.missririca) - Misskey, Calckey
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
+* [trunks](https://play.google.com/store/apps/details?id=com.decad3nce.trunks)
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - działa także z Pixelfedem i pewnie wszystkim innym, co implementuje API zgodne z Mastodonem 
 * [Tusky Nighly](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky.test) - wersja testowa, umożliwia wczesny dostęp do nowych funkcji, ale może być niestabilna
 
