@@ -40,4 +40,4 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 ## Desktop
 
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
-* [Whalebird] - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
+* [Whalebird](https://whalebird.social/en/desktop/contents) - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
