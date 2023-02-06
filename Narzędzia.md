@@ -4,3 +4,4 @@ Zewnętrzne aplikacje dostarczające funkcje, których w Mastodonie nie ma.
 * [Followgraph for Mastodon](https://followgraph.vercel.app/) - umożliwia odnalezienie nowych osób do obserwowania poprzez sprawdzenie, kogo obserwują ludzie, których obserwujesz
 * [Mastodon Bookmark RSS](https://bookmark-rss.services.woodland.cafe/) - umożliwia zasubskrybowanie zakładek Mastodona w postaci kanału RSS
 * [Share Mastodon posts better](https://mstdn.link/) - domyślny podgląd linków z Mastodona w wiadomościach na iOS i macOS nie wygląda zbyt zachęcająco. To narzędzie poprawia ten defekt
+* [Goodies for Mastodon](https://fo.llow.social/goodies) - narzędzia dla Mastodona: przyciski 'follow' i 'share', osadzanie osi czasu
