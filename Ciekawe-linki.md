@@ -36,6 +36,10 @@ https://bobiko.blog/2022/12/wlasny-mastodon-podsumowanie/
 
 https://www.offbeatbits.com/self-hosting-mastodon-for-the-adventurous/
 
+## Moderacja
+
+https://docs.google.com/document/d/1LK8QL-OFpiXBy0YqUw7U4qmJOUIOaryisaqQB0jBQMs
+
 ## Historia
 
 https://privacy.thenexus.today/mastodon-a-partial-history/
@@ -89,3 +93,5 @@ https://carlschwan.eu/2020/12/29/adding-comments-to-your-static-blog-with-mastod
 https://radiofreefedi.net/
 
 https://botsin.space/@PleaseCaption
+
+https://docs.google.com/spreadsheets/d/1De5KRwqMIdwEryfoeBLARgxF7QgKkeOQBCilKuIdAXE/edit#gid=0 - porównanie funkcji różnych klientów Mastodona
