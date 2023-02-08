@@ -40,6 +40,8 @@ https://www.offbeatbits.com/self-hosting-mastodon-for-the-adventurous/
 
 https://docs.google.com/document/d/1LK8QL-OFpiXBy0YqUw7U4qmJOUIOaryisaqQB0jBQMs
 
+https://github.com/joyeusenoelle/GuideToMastodon/blob/main/Moderation.md
+
 ## Historia
 
 https://privacy.thenexus.today/mastodon-a-partial-history/
