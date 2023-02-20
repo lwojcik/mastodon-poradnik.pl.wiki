@@ -5,5 +5,5 @@ Zewnętrzne aplikacje dostarczające funkcje, których w Mastodonie nie ma, albo
 * [Goodies for Mastodon](https://fo.llow.social/goodies) - narzędzia dla Mastodona: przyciski 'follow' i 'share', osadzanie osi czasu
 * [JustMyToots](https://justmytoots.com/) - wyświetla statusy użytkownika z pominięciem podbić, pomocne przy przeszukiwaniu własnego archiwum
 * [Mastodon Bookmark RSS](https://bookmark-rss.services.woodland.cafe/) - umożliwia zasubskrybowanie zakładek Mastodona w postaci kanału RSS
-* [Share Mastodon posts better](https://mstdn.link/) - domyślny podgląd linków z Mastodona w wiadomościach na iOS i macOS nie wygląda zbyt zachęcająco. To narzędzie poprawia ten defekt
 * [Mastodon Threaded Reply View](https://mastodon-thread-view.jvns.ca/) - podgląd tootów z konta wraz z wątkowaniem odpowiedzi
+* [Share Mastodon posts better](https://mstdn.link/) - domyślny podgląd linków z Mastodona w wiadomościach na iOS i macOS nie wygląda zbyt zachęcająco. To narzędzie poprawia ten defekt
