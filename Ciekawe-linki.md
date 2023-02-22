@@ -72,11 +72,7 @@ https://paulstamatiou.com/mastodon/
 
 https://toot.cat/@arjache/109633249015910861
 
-https://nolanlawson.com/2023/01/09/retiring-pinafore/ (Pinafore jest wspomniany w treści poradnika, być może ważne)
-
 https://chriswere.wales/links#mastodon
-
-https://masto.ai/@melsaywhat@mstdn.games/109717925462065234 (sprawdzić odpowiedź na to pytanie, może uzupełnić poradnik o to)
 
 https://sethgoldstein.me/fediverse-resources/
 
