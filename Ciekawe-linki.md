@@ -97,3 +97,5 @@ https://botsin.space/@PleaseCaption
 https://docs.google.com/spreadsheets/d/1De5KRwqMIdwEryfoeBLARgxF7QgKkeOQBCilKuIdAXE/edit#gid=0 - porównanie funkcji różnych klientów Mastodona
 
 https://github.com/emilebosch/awesome-fediverse
+
+https://www.caseywatts.com/blog/welcome-to-mastodon/
