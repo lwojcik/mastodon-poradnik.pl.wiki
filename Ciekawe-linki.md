@@ -99,3 +99,5 @@ https://docs.google.com/spreadsheets/d/1De5KRwqMIdwEryfoeBLARgxF7QgKkeOQBCilKuId
 https://github.com/emilebosch/awesome-fediverse
 
 https://www.caseywatts.com/blog/welcome-to-mastodon/
+
+https://wiki.nikiv.dev/social-networks/mastodon
