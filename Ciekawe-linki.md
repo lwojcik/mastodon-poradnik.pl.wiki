@@ -58,6 +58,8 @@ https://www.w3.org/TR/2016/WD-activitypub-20160128/
 
 ## Nieposortowane
 
+https://mastodon.surazal.net/@zalasur/109948661251053450
+
 https://allthings.how/what-happens-if-my-mastodon-server-shuts-down/
 
 https://www.hughrundle.net/home-invasion/
