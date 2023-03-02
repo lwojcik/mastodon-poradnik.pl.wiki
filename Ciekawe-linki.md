@@ -46,6 +46,8 @@ https://github.com/joyeusenoelle/GuideToMastodon/blob/main/Moderation.md
 
 ## Historia
 
+https://medium.com/@davidslifka_86286/mastodon-the-movie-b2671887606e
+
 https://privacy.thenexus.today/mastodon-a-partial-history/
 
 https://ansuz.sooke.bc.ca/entry/335
