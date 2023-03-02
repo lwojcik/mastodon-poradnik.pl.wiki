@@ -2,6 +2,7 @@ Zewnętrzne aplikacje dostarczające funkcje, których w Mastodonie nie ma, albo
 
 * [Bilingual Posting Tool](https://bilangpost.tomaszdunia.pl/) - ułatwia pisanie dwujęzycznych postów
 * [emojos.in](https://emojos.in/) - umożliwia sprawdzenie, jakie niestandardowe emoji są dostępne na konkretnych serwerach Mastodona
+* [Fediview](https://fediview.com/) - eksperymentalne narzędzie prezentujące wpisy według algorytmu
 * [Followgraph for Mastodon](https://followgraph.vercel.app/) - umożliwia odnalezienie nowych osób do obserwowania poprzez sprawdzenie, kogo obserwują ludzie, których obserwujesz
 * [Goodies for Mastodon](https://fo.llow.social/goodies) - narzędzia dla Mastodona: przyciski 'follow' i 'share', osadzanie osi czasu
 * [JustMyToots](https://justmytoots.com/) - wyświetla statusy użytkownika z pominięciem podbić, pomocne przy przeszukiwaniu własnego archiwum
