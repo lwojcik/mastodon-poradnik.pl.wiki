@@ -58,6 +58,8 @@ https://www.w3.org/TR/2016/WD-activitypub-20160128/
 
 ## Nieposortowane
 
+https://medium.com/@davidslifka_86286/what-the-mastodon-ecosystem-needs-to-scale-cb845f30cfe8
+
 https://mastodon.surazal.net/@zalasur/109948661251053450
 
 https://allthings.how/what-happens-if-my-mastodon-server-shuts-down/
