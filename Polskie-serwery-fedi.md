@@ -5,7 +5,6 @@ Alfabetyczna lista linków do polskich serwerów Mastodona oraz innych projektó
 ### Ogólnodostępne
 
 * [101010.pl](https://101010.pl/)
-* [dadalo.pl](https://dadalo.pl/)
 * [mastodon.com.pl](https://mastodon.com.pl/)
 * [mastodon.pl](https://mastodon.pl/)
 * [pol.social](https://pol.social/)
