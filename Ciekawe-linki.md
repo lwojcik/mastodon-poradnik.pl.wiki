@@ -26,6 +26,8 @@ https://famichiki.jp/@stopthatgirl7/109640914870681822
 
 https://info.mstdn.games/
 
+https://controlaltdelete.technology/articles/the-mastodons-guide-to-the-fediverse.html
+
 ## Hostowanie / Administracja
 
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/
