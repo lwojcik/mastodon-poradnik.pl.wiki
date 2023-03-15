@@ -40,6 +40,8 @@ https://bobiko.blog/2022/12/wlasny-mastodon-podsumowanie/
 
 https://www.offbeatbits.com/self-hosting-mastodon-for-the-adventurous/
 
+https://courtney.codes/posts/hosting-a-mastodon-instance/
+
 ## Moderacja
 
 https://docs.google.com/document/d/1LK8QL-OFpiXBy0YqUw7U4qmJOUIOaryisaqQB0jBQMs
