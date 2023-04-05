@@ -36,6 +36,7 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 * [Toot!](https://apps.apple.com/app/toot/id1229021451?ls=1)
 * [trunks](https://testflight.apple.com/join/g8J05VSB) - beta
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
+* [Vernissage](https://apps.apple.com/pl/app/vernissage-for-pixelfed/id1663543216) - Pixelfed
 * [Woolly](https://apps.apple.com/us/app/woolly-for-mastodon/id6444360628)
 
 ## Desktop
