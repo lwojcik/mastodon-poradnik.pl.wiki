@@ -41,5 +41,6 @@ Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://j
 
 ## Desktop
 
+* [Ellie](https://ellie.software/) - Windows
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
 * [Whalebird](https://whalebird.social/en/desktop/contents) - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
