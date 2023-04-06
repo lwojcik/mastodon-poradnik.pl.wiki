@@ -1,6 +1,6 @@
 Klienty dla Mastodona oraz innych projektów ActivityPub na różne platformy.
 
-Lista aplikacji dostępna jest także na [oficjalnej stronie projektu](https://joinmastodon.org/apps).
+Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie projektu](https://joinmastodon.org/apps).
 
 ## WWW
 
