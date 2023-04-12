@@ -64,6 +64,8 @@ https://www.w3.org/TR/2016/WD-activitypub-20160128/
 
 ## Nieposortowane
 
+https://lisawilliams.github.io/lisa/tech/2022/11/28/mastodon-101-for-journalists.html
+
 https://tweesecake.social/@weirdwriter/109954577373077828
 
 https://medium.com/@davidslifka_86286/what-the-mastodon-ecosystem-needs-to-scale-cb845f30cfe8
