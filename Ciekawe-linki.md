@@ -28,6 +28,8 @@ https://info.mstdn.games/
 
 https://controlaltdelete.technology/articles/the-mastodons-guide-to-the-fediverse.html
 
+https://mattbrown.dev/mastodon/
+
 ## Hostowanie / Administracja
 
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/
