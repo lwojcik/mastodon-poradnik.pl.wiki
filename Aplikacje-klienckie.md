@@ -31,6 +31,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Mastodon for iPhone and iPad](https://apps.apple.com/us/app/mastodon-for-iphone-and-ipad/id1571998974) - oficjalna
 * [Ice Cubes for Mastodon](https://apps.apple.com/us/app/ice-cubes-for-mastodon/id6444915884)
 * [Ivory for Mastodon by Tapbots](https://apps.apple.com/us/app/ivory-for-mastodon-by-tapbots/id6444602274)
+* [Mammoth](https://apps.apple.com/app/mammoth-for-mastodon/id1667573899)
 * [Metatext](https://apps.apple.com/us/app/metatext/id1523996615)
 * [MissRirica](https://apps.apple.com/app/missririca/id1659214999) - Misskey, Calckey
 * [Toot!](https://apps.apple.com/app/toot/id1229021451?ls=1)
