@@ -22,3 +22,4 @@ Alfabetyczna lista linków do polskich serwerów Mastodona oraz innych projektó
 * [kinowolnosc.pl](https://kinowolnosc.pl/) - Peertube
 * [nadajnik.org](https://nadajnik.org) - Kbin
 * [szmer.info](https://szmer.info) - Lemmy
+* [writefreely.pl](https://writefreely.pl/) - WriteFreely
