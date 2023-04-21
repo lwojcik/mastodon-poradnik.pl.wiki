@@ -20,6 +20,7 @@ Alfabetyczna lista linków do polskich serwerów Mastodona oraz innych projektó
 
 * [karab.in](https://karab.in) - Kbin
 * [kinowolnosc.pl](https://kinowolnosc.pl/) - Peertube
+* [kopnij.in](https://kopnij.in/) - Kbin
 * [nadajnik.org](https://nadajnik.org) - Kbin
 * [szmer.info](https://szmer.info) - Lemmy
 * [writefreely.pl](https://writefreely.pl/) - WriteFreely
