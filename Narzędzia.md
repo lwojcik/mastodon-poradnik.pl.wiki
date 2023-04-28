@@ -12,4 +12,5 @@ Zewnętrzne aplikacje dostarczające funkcje, których w Mastodonie nie ma, albo
 * [Mastodon Scheduler](https://www.scheduler.mastodon.tools/) - narzędzie do publikowania wpisów z wyprzedzeniem
 * [Mastodon scheduler (Fedilab)](https://plan.fedilab.app/) - inne narzędzie do publikowania wpisów z wyprzedzeniem
 * [Mastodon Threaded Reply View](https://mastodon-thread-view.jvns.ca/) - podgląd tootów z konta wraz z wątkowaniem odpowiedzi
+* [Mastodon Tools](https://github.com/stefanbohacek/mastodon-tools) - rozszerzenie przeglądąrki z użytecznymi funkcjami
 * [Share Mastodon posts better](https://mstdn.link/) - domyślny podgląd linków z Mastodona w wiadomościach na iOS i macOS nie wygląda zbyt zachęcająco. To narzędzie poprawia ten defekt
