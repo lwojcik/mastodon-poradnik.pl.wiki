@@ -44,4 +44,5 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 
 * [Ellie](https://ellie.software/) - Windows
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
+* [Tuba](https://github.com/GeopJr/Tuba) - Linux
 * [Whalebird](https://whalebird.social/en/desktop/contents) - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
