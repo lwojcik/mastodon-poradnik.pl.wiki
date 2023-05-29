@@ -40,6 +40,10 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Vernissage](https://apps.apple.com/pl/app/vernissage-for-pixelfed/id1663543216) - Pixelfed
 * [Woolly](https://apps.apple.com/us/app/woolly-for-mastodon/id6444360628)
 
+## watchOS (Apple Watch)
+
+* [Odous for Mastodon](https://apps.apple.com/us/app/id6446084064)
+
 ## Desktop
 
 * [Ellie](https://ellie.software/) - Windows
