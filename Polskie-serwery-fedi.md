@@ -8,6 +8,7 @@ Alfabetyczna lista linków do polskich serwerów fediwersum (Mastodon oraz inne,
 * [mastodon.com.pl](https://mastodon.com.pl/)
 * [mastodon.pl](https://mastodon.pl/)
 * [pol.social](https://pol.social/)
+* [wspanialy.eu](https://wspanialy.eu/)
 
 ### Tematyczne / regionalne
 
