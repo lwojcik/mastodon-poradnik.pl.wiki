@@ -82,7 +82,7 @@ https://www.hughrundle.net/home-invasion/
 
 https://communitywiki.org/trunk/
 
-hxxps://podryban.pl/2023/01/04/dodaj-alt-do-grafiki-prosze/ (aktualnie offline :()
+https://podryban.eu/2023/01/04/dodaj-alt-do-grafiki-prosze/
 
 https://swiatczytnikow.pl/swiat-czytnikow-jest-na-mastodonie/
 
