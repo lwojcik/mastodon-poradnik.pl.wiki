@@ -66,6 +66,8 @@ https://www.w3.org/TR/2016/WD-activitypub-20160128/
 
 ## Nieposortowane
 
+https://mastodon.art/@Curator/109279035107793247
+
 https://lisawilliams.github.io/lisa/tech/2022/11/28/mastodon-101-for-journalists.html
 
 https://tweesecake.social/@weirdwriter/109954577373077828
