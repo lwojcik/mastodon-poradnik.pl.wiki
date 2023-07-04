@@ -23,6 +23,7 @@ Alfabetyczna lista linków do polskich serwerów fediwersum (Mastodon oraz inne,
 * [kbin.social](https://kbin.social/) - Kbin (anglojęzyczny)
 * [kinowolnosc.pl](https://kinowolnosc.pl/) - Peertube
 * [kopnij.in](https://kopnij.in/) - Kbin
+* [misskey.pl](https://misskey.pl) - Misskey
 * [nadajnik.org](https://nadajnik.org) - Kbin
 * [szmer.info](https://szmer.info) - Lemmy
 * [writefreely.pl](https://writefreely.pl/) - WriteFreely
