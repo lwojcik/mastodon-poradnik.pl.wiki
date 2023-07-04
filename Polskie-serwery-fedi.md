@@ -19,6 +19,7 @@ Alfabetyczna lista linków do polskich serwerów fediwersum (Mastodon oraz inne,
 
 ## Inne projekty fediwersum
 
+* [bin.pol.social](https://bin.pol.social/)
 * [karab.in](https://karab.in) - Kbin
 * [kbin.social](https://kbin.social/) - Kbin (anglojęzyczny)
 * [kinowolnosc.pl](https://kinowolnosc.pl/) - Peertube
