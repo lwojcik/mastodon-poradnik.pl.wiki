@@ -16,9 +16,13 @@ https://itbiznes.pl/poradnik/mastodon/ + video: https://www.youtube.com/watch?v=
 
 https://blog.tomaszdunia.pl/mastodon/
 
+https://www.internet-czas-dzialac.pl/co-zamiast-facebooka-i-instagrama-2022-fediverse/
+
 https://hello.dadalo.pl/
 
 https://www.youtube.com/watch?v=-RMIpjjdiwA
+
+https://framatube.org/w/9dRFC6Ya11NCVeYKn8ZhiD?start=0s
 
 https://sethgoldstein.me/fediverse-resources/
 
