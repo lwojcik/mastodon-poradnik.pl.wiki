@@ -10,6 +10,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [MastoPlus](https://mastoplus.com/)
 * [Phanpy](https://phanpy.social/)
 * [Semaphore](https://semaphore.social/)
+* [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma
 * [TheDesk](https://app.thedesk.top/)
 * [trunks](https://trunks.social/) 
 
@@ -48,6 +49,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 ## Desktop
 
 * [Ellie](https://ellie.software/) - Windows
+* [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma - Linux, macOS
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
 * [Tuba](https://github.com/GeopJr/Tuba) - Linux
 * [Whalebird](https://whalebird.social/en/desktop/contents) - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
