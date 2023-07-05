@@ -68,6 +68,8 @@ https://libranet.de/display/0b6b25a8-5563-d13d-c400-78f039709591
 
 https://www.w3.org/TR/2016/WD-activitypub-20160128/
 
+https://wedistribute.org/2023/06/a-partial-queer-trans-and-non-binary-history-of-mastodon-and-the-fediverse/
+
 ## Nieposortowane
 
 https://mastodon.art/@Curator/109279035107793247
