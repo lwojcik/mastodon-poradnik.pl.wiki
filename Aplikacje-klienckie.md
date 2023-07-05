@@ -12,7 +12,8 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Semaphore](https://semaphore.social/)
 * [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma
 * [TheDesk](https://app.thedesk.top/)
-* [trunks](https://trunks.social/) 
+* [trunks](https://trunks.social/)
+* [wefwef](https://wefwef.app) - Lemmy
 
 ## Android
 
