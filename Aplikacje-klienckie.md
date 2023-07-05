@@ -36,6 +36,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Mammoth](https://apps.apple.com/app/mammoth-for-mastodon/id1667573899)
 * [Metatext](https://apps.apple.com/us/app/metatext/id1523996615)
 * [MissRirica](https://apps.apple.com/app/missririca/id1659214999) - Misskey, Calckey
+* [Mona for Mastodon](https://apps.apple.com/app/id1659154653)
 * [Radiant for Mastodon](https://apps.apple.com/us/app/radiant-for-mastodon/id6444323022)
 * [Toot!](https://apps.apple.com/app/toot/id1229021451?ls=1)
 * [trunks](https://testflight.apple.com/join/g8J05VSB) - beta
