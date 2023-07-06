@@ -34,6 +34,16 @@ https://controlaltdelete.technology/articles/the-mastodons-guide-to-the-fedivers
 
 https://mattbrown.dev/mastodon/
 
+https://www.pcmag.com/how-to/how-to-get-started-on-mastodon-and-leave-twitter-behind
+
+https://www.pcmag.com/picks/quitting-twitter-try-these-alternative-social-media-networks
+
+https://www.pcmag.com/how-to/how-to-find-your-friends-on-mastodon
+
+https://www.pcmag.com/how-to/how-to-follow-people-on-mastodon
+
+https://www.pcmag.com/how-to/how-to-pick-a-mastodon-server
+
 ## Hostowanie / Administracja
 
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/
