@@ -13,5 +13,7 @@ Zewnętrzne aplikacje dostarczające funkcje, których w Mastodonie nie ma, albo
 * [Mastodon scheduler (Fedilab)](https://plan.fedilab.app/) - inne narzędzie do publikowania wpisów z wyprzedzeniem
 * [Mastodon Threaded Reply View](https://mastodon-thread-view.jvns.ca/) - podgląd tootów z konta wraz z wątkowaniem odpowiedzi
 * [Mastodon Tools](https://github.com/stefanbohacek/mastodon-tools) - rozszerzenie przeglądąrki z użytecznymi funkcjami
+* [Movetodon](https://www.movetodon.org/) - narzędzie do odnajdywania kontaktów z Twittera na Mastodonie
 * [Scraper Snitch](https://mastodon.bentasker.co.uk/@scrapersnitch) - adresowany głównie do administratorów instancji - bot publikujący adresy IP podejrzewane o zapisywanie (scraping) danych z serwerów Mastodona
 * [Share Mastodon posts better](https://mstdn.link/) - domyślny podgląd linków z Mastodona w wiadomościach na iOS i macOS nie wygląda zbyt zachęcająco. To narzędzie poprawia ten defekt
+* [Twittodon](https://twittodon.com/) - narzędzie do weryfikacji połączeń pomiędzy Twoimi kontami na Twitterze i Mastodonie
