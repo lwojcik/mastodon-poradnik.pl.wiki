@@ -58,6 +58,8 @@ https://www.offbeatbits.com/self-hosting-mastodon-for-the-adventurous/
 
 https://courtney.codes/posts/hosting-a-mastodon-instance/
 
+https://web.koyu.space/posts/mastodon-admin-journey
+
 ## Moderacja
 
 https://docs.google.com/document/d/1LK8QL-OFpiXBy0YqUw7U4qmJOUIOaryisaqQB0jBQMs
