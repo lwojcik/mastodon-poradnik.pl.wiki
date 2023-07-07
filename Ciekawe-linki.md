@@ -66,6 +66,8 @@ https://docs.google.com/document/d/1LK8QL-OFpiXBy0YqUw7U4qmJOUIOaryisaqQB0jBQMs
 
 https://github.com/joyeusenoelle/GuideToMastodon/blob/main/Moderation.md
 
+https://writer.oliphant.social/oliphant/the-oliphant-social-blocklist
+
 ## Historia
 
 https://medium.com/@davidslifka_86286/mastodon-the-movie-b2671887606e
