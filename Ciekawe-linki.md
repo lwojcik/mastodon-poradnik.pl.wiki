@@ -86,6 +86,8 @@ https://wedistribute.org/2023/06/a-partial-queer-trans-and-non-binary-history-of
 
 ## Nieposortowane
 
+https://privacy.thenexus.today/should-the-fediverse-welcome-surveillance-capitalism/
+
 https://mastodon.art/@Curator/109279035107793247
 
 https://lisawilliams.github.io/lisa/tech/2022/11/28/mastodon-101-for-journalists.html
