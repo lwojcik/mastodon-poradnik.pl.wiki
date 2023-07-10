@@ -44,6 +44,8 @@ https://www.pcmag.com/how-to/how-to-follow-people-on-mastodon
 
 https://www.pcmag.com/how-to/how-to-pick-a-mastodon-server
 
+https://maria-antoniak.github.io/2023/07/04/notes-on-mastodon.html
+
 ## Hostowanie / Administracja
 
 https://bobiko.blog/2022/11/mastodon-mam-i-ja/
