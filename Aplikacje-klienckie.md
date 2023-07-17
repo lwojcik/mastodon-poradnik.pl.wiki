@@ -51,6 +51,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 
 ## Desktop
 
+* [DOStodon](https://github.com/SuperIlu/DOStodon) - DOS
 * [Ellie](https://ellie.software/) - Windows
 * [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma - Linux, macOS
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
