@@ -88,6 +88,8 @@ https://wedistribute.org/2023/06/a-partial-queer-trans-and-non-binary-history-of
 
 ## Nieposortowane
 
+https://distro.f-91w.club/masto-opsec/
+
 https://drewdevault.com/2023/06/30/Social-and-parasocial-media.html
 
 https://privacy.thenexus.today/should-the-fediverse-welcome-surveillance-capitalism/
