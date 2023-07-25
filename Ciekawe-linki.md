@@ -24,8 +24,6 @@ https://wildasoftware.pl/post/jak-wejsc-mastodona-szybki-tutorial
 
 https://www.youtube.com/watch?v=-RMIpjjdiwA
 
-https://framatube.org/w/9dRFC6Ya11NCVeYKn8ZhiD?start=0s
-
 ## Poradniki / tutoriale (anglojęzyczne)
 
 https://sethgoldstein.me/fediverse-resources/
@@ -49,6 +47,8 @@ https://www.pcmag.com/how-to/how-to-follow-people-on-mastodon
 https://www.pcmag.com/how-to/how-to-pick-a-mastodon-server
 
 https://maria-antoniak.github.io/2023/07/04/notes-on-mastodon.html
+
+https://framatube.org/w/9dRFC6Ya11NCVeYKn8ZhiD
 
 ## Hostowanie / Administracja
 
