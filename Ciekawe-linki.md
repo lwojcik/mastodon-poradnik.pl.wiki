@@ -2,7 +2,7 @@ Różne użyteczne linki dotyczące Mastodona i fediwersum.
 
 Być może jest to baza dla nowych pytań / odpowiedzi. Być może coś co mogłoby uzupełnić już istniejące pytania. A być może ja to tu wkleiłem tylko dlatego, że wspomina o Mastodonie / fediwersum ale jeszcze nie wiem, co z tym zrobić. Takie pudełko czekoladek.
 
-## Poradniki / tutoriale / artykuły wprowadzające
+## Poradniki / tutoriale / artykuły wprowadzające (po polsku)
 
 https://zb3.org/m0bi13/algorytm-mastodona
 
@@ -20,9 +20,13 @@ https://www.internet-czas-dzialac.pl/co-zamiast-facebooka-i-instagrama-2022-fedi
 
 https://hello.dadalo.pl/
 
+https://wildasoftware.pl/post/jak-wejsc-mastodona-szybki-tutorial
+
 https://www.youtube.com/watch?v=-RMIpjjdiwA
 
 https://framatube.org/w/9dRFC6Ya11NCVeYKn8ZhiD?start=0s
+
+## Poradniki / tutoriale (anglojęzyczne)
 
 https://sethgoldstein.me/fediverse-resources/
 
