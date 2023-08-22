@@ -23,6 +23,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [lemmur](https://play.google.com/store/apps/details?id=com.krawieck.lemmur) - Lemmy
 * [Megalodon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.sk&hl=en&gl=US)
 * [MissRirica](https://play.google.com/store/apps/details?id=space.riinswork.missririca) - Misskey, Calckey
+* [Rodent - A Client for Mastodon](https://play.google.com/store/apps/details?id=social.rodent)
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [trunks](https://play.google.com/store/apps/details?id=com.decad3nce.trunks)
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - działa także z Pixelfedem i pewnie wszystkim innym, co implementuje API zgodne z Mastodonem 
