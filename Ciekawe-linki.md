@@ -74,6 +74,8 @@ https://github.com/joyeusenoelle/GuideToMastodon/blob/main/Moderation.md
 
 https://writer.oliphant.social/oliphant/the-oliphant-social-blocklist
 
+https://tenforward.blog/a-guide-to-moderating-in-the-fediverse-the-basics/
+
 ## Historia
 
 https://medium.com/@davidslifka_86286/mastodon-the-movie-b2671887606e
