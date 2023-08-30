@@ -11,6 +11,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Phanpy](https://phanpy.social/)
 * [Semaphore](https://semaphore.social/)
 * [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma
+* [Statuzer](https://statuzer.com/)
 * [TheDesk](https://app.thedesk.top/)
 * [trunks](https://trunks.social/)
 * [wefwef](https://wefwef.app) - Lemmy
