@@ -82,6 +82,8 @@ https://wirebird.com/artiblocks/defining-secondhand-smoke
 
 https://nivenly.org/docs/papers/fsep/
 
+https://tweaking.thebad.space/
+
 ## Historia
 
 https://medium.com/@davidslifka_86286/mastodon-the-movie-b2671887606e
