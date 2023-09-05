@@ -80,6 +80,8 @@ https://tenforward.blog/a-guide-to-moderating-in-the-fediverse-the-basics/
 
 https://wirebird.com/artiblocks/defining-secondhand-smoke
 
+https://nivenly.org/docs/papers/fsep/
+
 ## Historia
 
 https://medium.com/@davidslifka_86286/mastodon-the-movie-b2671887606e
