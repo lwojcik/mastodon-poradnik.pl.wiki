@@ -84,6 +84,8 @@ https://nivenly.org/docs/papers/fsep/
 
 https://tweaking.thebad.space/
 
+https://fediseer.com/
+
 ## Historia
 
 https://medium.com/@davidslifka_86286/mastodon-the-movie-b2671887606e
