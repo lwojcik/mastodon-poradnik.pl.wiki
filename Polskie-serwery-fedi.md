@@ -1,4 +1,4 @@
-Alfabetyczna lista linków do polskich serwerów fediwersum (Mastodon oraz inne, które się z nim dogadują dzięki magii protokołu ActivityPub).
+Alfabetyczna lista linków do polecanych polskich serwerów fediwersum (Mastodon oraz inne, które się z nim dogadują dzięki magii protokołu ActivityPub).
 
 ## Mastodon
 
