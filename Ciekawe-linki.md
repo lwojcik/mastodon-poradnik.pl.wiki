@@ -86,6 +86,8 @@ https://tweaking.thebad.space/
 
 https://fediseer.com/
 
+https://handbook.spinster.xyz/
+
 ## Historia
 
 https://medium.com/@davidslifka_86286/mastodon-the-movie-b2671887606e
