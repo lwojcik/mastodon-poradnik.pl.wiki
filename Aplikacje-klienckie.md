@@ -56,6 +56,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [DOStodon](https://github.com/SuperIlu/DOStodon) - DOS
 * [Ellie](https://ellie.software/) - Windows
 * [Macstodon](https://github.com/smallsco/macstodon) - Classic Mac OS
+* [Mastodon for Apple II](https://www.colino.net/wordpress/en/mastodon-for-apple-ii/) - Apple II, IIc, IIe, IIGS
 * [Mastodon for Workgroups](https://github.com/meyskens/mastodon-for-workgroups) - Windows 95
 * [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma - Windows, Linux, macOS
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
