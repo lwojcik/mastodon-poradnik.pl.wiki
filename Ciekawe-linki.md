@@ -18,8 +18,6 @@ https://blog.tomaszdunia.pl/mastodon/
 
 https://www.internet-czas-dzialac.pl/co-zamiast-facebooka-i-instagrama-2022-fediverse/
 
-https://hello.dadalo.pl/
-
 https://wildasoftware.pl/post/jak-wejsc-mastodona-szybki-tutorial
 
 https://www.youtube.com/watch?v=-RMIpjjdiwA
