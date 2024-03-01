@@ -38,7 +38,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Ivory for Mastodon by Tapbots](https://apps.apple.com/us/app/ivory-for-mastodon-by-tapbots/id6444602274)
 * [Mammoth](https://apps.apple.com/app/mammoth-for-mastodon/id1667573899)
 * [Mastoot](https://apps.apple.com/us/app/mastoot/id1501485410)
-* [Metatext](https://apps.apple.com/us/app/metatext/id1523996615)
+* [Metatext](https://apps.apple.com/us/app/metatext/id1523996615) - nierozwijany od listopada 2022 r.
 * [MissRirica](https://apps.apple.com/app/missririca/id1659214999) - Misskey, Calckey
 * [Mona for Mastodon](https://apps.apple.com/app/id1659154653)
 * [Radiant for Mastodon](https://apps.apple.com/us/app/radiant-for-mastodon/id6444323022)
