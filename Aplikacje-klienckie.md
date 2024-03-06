@@ -59,7 +59,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 
 * [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey
 
-## Desktop
+## Desktop (macOS, Windows, Linux, inne)
 
 * [DOStodon](https://github.com/SuperIlu/DOStodon) - DOS
 * [Fedistar](https://fedistar.net/) - Windows, macOS, Linux
