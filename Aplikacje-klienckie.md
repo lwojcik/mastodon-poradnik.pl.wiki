@@ -43,6 +43,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [MissRirica](https://apps.apple.com/app/missririca/id1659214999) - Misskey, Calckey
 * [Mona for Mastodon](https://apps.apple.com/app/id1659154653)
 * [Radiant for Mastodon](https://apps.apple.com/us/app/radiant-for-mastodon/id6444323022)
+* [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey
 * [Toot!](https://apps.apple.com/app/toot/id1229021451?ls=1)
 * [trunks](https://testflight.apple.com/join/g8J05VSB) - beta
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
@@ -52,6 +53,11 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 ## watchOS (Apple Watch)
 
 * [Odous for Mastodon](https://apps.apple.com/us/app/id6446084064)
+* [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey
+
+## VisionOS (Apple Vision Pro)
+
+* [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey
 
 ## Desktop
 
@@ -61,6 +67,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Mastodon for Apple II](https://www.colino.net/wordpress/en/mastodon-for-apple-ii/) - Apple II, IIc, IIe, IIGS
 * [Mastodon for Workgroups](https://github.com/meyskens/mastodon-for-workgroups) - Windows 95
 * [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma - Windows, Linux, macOS
+* [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey - macOS
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
 * [Tuba](https://github.com/GeopJr/Tuba) - Linux
 * [Whalebird](https://whalebird.social/en/desktop/contents) - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
