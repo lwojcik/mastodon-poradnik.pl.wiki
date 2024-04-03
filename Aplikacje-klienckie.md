@@ -23,6 +23,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
 * [Jerboa for Lemmy](https://play.google.com/store/apps/details?id=com.jerboa) - Lemmy
 * [lemmur](https://play.google.com/store/apps/details?id=com.krawieck.lemmur) - Lemmy
+* [Mastify](https://play.google.com/store/apps/details?id=com.github.whitescent.mastify)
 * [Megalodon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.sk&hl=en&gl=US)
 * [MissRirica](https://play.google.com/store/apps/details?id=space.riinswork.missririca) - Misskey, Calckey
 * [Moshidon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.moshinda)
