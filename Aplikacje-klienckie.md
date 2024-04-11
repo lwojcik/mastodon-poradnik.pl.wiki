@@ -27,6 +27,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Megalodon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.sk&hl=en&gl=US)
 * [MissRirica](https://play.google.com/store/apps/details?id=space.riinswork.missririca) - Misskey, Calckey
 * [Moshidon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.moshinda)
+* [Pachli](https://play.google.com/store/apps/details?id=app.pachli)
 * [Rodent - A Client for Mastodon](https://play.google.com/store/apps/details?id=social.rodent)
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [trunks](https://play.google.com/store/apps/details?id=com.decad3nce.trunks)
