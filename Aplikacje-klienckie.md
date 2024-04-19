@@ -12,7 +12,6 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Semaphore](https://semaphore.social/)
 * [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma
 * [Statuzer](https://statuzer.com/)
-* [Subway Tooter](https://play.google.com/store/apps/details?id=jp.juggler.subwaytooter)
 * [TheDesk](https://app.thedesk.top/)
 * [trunks](https://trunks.social/)
 * [wefwef](https://wefwef.app) - Lemmy
@@ -29,6 +28,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Moshidon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.moshinda)
 * [Pachli](https://play.google.com/store/apps/details?id=app.pachli)
 * [Rodent - A Client for Mastodon](https://play.google.com/store/apps/details?id=social.rodent)
+* [Subway Tooter](https://play.google.com/store/apps/details?id=jp.juggler.subwaytooter)
 * [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [trunks](https://play.google.com/store/apps/details?id=com.decad3nce.trunks)
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - działa także z Pixelfedem i pewnie wszystkim innym, co implementuje API zgodne z Mastodonem 
