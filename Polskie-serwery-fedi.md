@@ -4,11 +4,11 @@ Alfabetyczna lista linków do polecanych polskich serwerów fediwersum (Mastodon
 
 ### Ogólnodostępne
 
+* [101010.pl](https://101010.pl/)
 * [mastodon.com.pl](https://mastodon.com.pl/)
 * [mastodon.pl](https://mastodon.pl/)
 * [pol.social](https://pol.social/) - maks. 2048 znaków
 * [wspanialy.eu](https://wspanialy.eu/) - maks. 9999 znaków
-<!-- 101010.pl też nie lubimy, niedojrzała moderacja dająca schronienie rasistowskim pomiotom -->
 
 ### Tematyczne / regionalne
 
