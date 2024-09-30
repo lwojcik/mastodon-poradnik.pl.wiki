@@ -14,17 +14,10 @@ Alfabetyczna lista linków do polecanych polskich serwerów fediwersum (Mastodon
 
 * [0x3c.pl](https://0x3c.pl) - przystań dla hakerów, mejkerów, i wszelkiej maści kreatywnych i technicznych osób z okolic Trójmiasta
 * [lewacki.space](https://lewacki.space/) - skierowany przede wszystkim do osób o szeroko rozumianych poglądach lewicowych
-* [social.puczat.pl](https://social.puczat.pl/) - część internetowych usług oferowanych przez Internetową Społeczność "Piękny Umysł" - [web.puczat.pl/wp/o-nas](https://web.puczat.pl/wp/o-nas/)
-* [spojnik.works](https://spojnik.works/) - serwer Stowarzyszenia Spójnik, którego celem jest integracja środowisk lewicowych. Zapraszamy wszystkie osoby, którym bliskie są idee wolności, równości, siostrzeństwa i sprawiedliwości społecznej
+* [73-110.pl](https://73-110.pl) - uruchomiony z myślą o mieszkańcach i sympatykach Stargardu i okolic
 
 ## Inne projekty fediwersum
 
 * [bin.pol.social](https://bin.pol.social/) - Kbin
-* [karab.in](https://karab.in) - Kbin, oficjalny
-* [kbin.social](https://kbin.social/) - Kbin, oficjalny (anglojęzyczny)
-* [kinowolnosc.pl](https://kinowolnosc.pl/) - Peertube
-* [kopnij.in](https://kopnij.in/) - Kbin
-* [misskey.pl](https://misskey.pl) - Misskey
-* [nadajnik.org](https://nadajnik.org) - Kbin
 * [szmer.info](https://szmer.info) - Lemmy
-* [writefreely.pl](https://writefreely.pl/) - WriteFreely
+* [mobilizon.pl](https://mobilizon.pl/) - Mobilizon
