@@ -4,7 +4,7 @@ Alfabetyczna lista linków do polecanych polskich serwerów fediwersum (Mastodon
 
 ### Ogólnodostępne
 
-<!-- mastodon.com.pl nie lubimy, admin jest transfobicznym kawałem skurwiela: https://lkmt.us/trash/spoofy.png -->
+* [mastodon.com.pl](https://mastodon.com.pl/)
 <!-- 101010.pl też nie lubimy, niedojrzała moderacja dająca schronienie rasistowskim pomiotom -->
 * [mastodon.pl](https://mastodon.pl/)
 * [pol.social](https://pol.social/) - maks. 2048 znaków
