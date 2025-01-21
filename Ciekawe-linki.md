@@ -58,8 +58,6 @@ https://bobiko.blog/2022/12/wlasny-mastodon-cache-i-optymalizacja/
 
 https://bobiko.blog/2022/12/wlasny-mastodon-podsumowanie/
 
-https://www.offbeatbits.com/self-hosting-mastodon-for-the-adventurous/
-
 https://courtney.codes/posts/hosting-a-mastodon-instance/
 
 https://web.koyu.space/posts/mastodon-admin-journey
