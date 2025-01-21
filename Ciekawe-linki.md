@@ -10,7 +10,7 @@ https://fediverse.pl/
 
 https://www.damianwajer.com/blog/fediverse-social-media/
 
-https://informaton.blog/2021/10/17/poradnik-do-mastodona-dla-osob-niewidomych/
+https://informaton.blog/2021-10-17-poradnik-do-mastodona-dla-osob-niewidomych/
 
 https://itbiznes.pl/poradnik/mastodon/ + video: https://www.youtube.com/watch?v=vTnRPuD4p50
 
