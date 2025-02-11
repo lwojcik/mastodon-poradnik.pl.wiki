@@ -12,6 +12,7 @@ Zewnętrzne aplikacje dostarczające funkcje, których w Mastodonie nie ma, albo
 * [Mastodon Bookmark RSS](https://bookmark-rss.services.woodland.cafe/) - umożliwia zasubskrybowanie zakładek Mastodona w postaci kanału RSS
 * [Mastodon Scheduler](https://www.scheduler.mastodon.tools/) - narzędzie do publikowania wpisów z wyprzedzeniem
 * [Mastodon scheduler (Fedilab)](https://plan.fedilab.app/) - inne narzędzie do publikowania wpisów z wyprzedzeniem
+* [Mastodon Starter Packs](https://fedidevs.com/starter-packs/) - pakiety (tzw. starter packi) osób do hurtowego obserwowania oraz narzędzie do ich tworzenia
 * [Mastodon Threaded Reply View](https://mastodon-thread-view.jvns.ca/) - podgląd tootów z konta wraz z wątkowaniem odpowiedzi
 * [Mastodon Tools](https://github.com/stefanbohacek/mastodon-tools) - rozszerzenie przeglądąrki z użytecznymi funkcjami
 * [Movetodon](https://www.movetodon.org/) - narzędzie do odnajdywania kontaktów z Twittera na Mastodonie
