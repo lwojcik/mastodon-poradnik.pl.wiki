@@ -19,6 +19,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 ## Android
 
 * [Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - oficjalna
+* [Dhaaga](https://suvam.io/dhaaga)
 * [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
 * [Jerboa for Lemmy](https://play.google.com/store/apps/details?id=com.jerboa) - Lemmy
 * [Mastify](https://play.google.com/store/apps/details?id=com.github.whitescent.mastify)
