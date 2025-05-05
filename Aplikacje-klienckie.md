@@ -47,6 +47,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Metatext](https://apps.apple.com/us/app/metatext/id1523996615) - nierozwijany od listopada 2022 r.
 * [MissRirica](https://apps.apple.com/app/missririca/id1659214999) - Misskey, Calckey
 * [Mona for Mastodon](https://apps.apple.com/app/id1659154653)
+* [Pixelix](https://apps.apple.com/us/app/pixelix-a-pixelfed-client/id6743839819) - Pixelfed
 * [Radiant for Mastodon](https://apps.apple.com/us/app/radiant-for-mastodon/id6444323022)
 * [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey
 * [Toot!](https://apps.apple.com/app/toot/id1229021451?ls=1)
