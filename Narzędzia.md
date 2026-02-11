@@ -8,7 +8,6 @@ Zewnętrzne aplikacje dostarczające funkcje, których w Mastodonie nie ma, albo
 * [JustMyToots](https://justmytoots.com/) - wyświetla statusy użytkownika z pominięciem podbić, pomocne przy przeszukiwaniu własnego archiwum
 * [Masto List Importer](https://www.eliotlash.com/masto-list-importer/) - narzędzie do importowania list
 * [Mastodon List Manager](https://www.mastodonlistmanager.org/main) - narzędzie do zarządzania listami
-* [MastoMetrics](https://mastometrics.com/) - statystyki konta na Mastodonie
 * [Mastodon Bookmark RSS](https://bookmark-rss.services.woodland.cafe/) - umożliwia zasubskrybowanie zakładek Mastodona w postaci kanału RSS
 * [Mastodon Scheduler](https://www.scheduler.mastodon.tools/) - narzędzie do publikowania wpisów z wyprzedzeniem
 * [Mastodon scheduler (Fedilab)](https://plan.fedilab.app/) - inne narzędzie do publikowania wpisów z wyprzedzeniem
