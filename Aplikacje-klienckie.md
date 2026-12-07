@@ -39,16 +39,15 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Mastodon for iPhone and iPad](https://apps.apple.com/us/app/mastodon-for-iphone-and-ipad/id1571998974) - oficjalna
 * [Ice Cubes for Mastodon](https://apps.apple.com/us/app/ice-cubes-for-mastodon/id6444915884)
 * [Ivory for Mastodon by Tapbots](https://apps.apple.com/us/app/ivory-for-mastodon-by-tapbots/id6444602274)
-* [Mammoth](https://apps.apple.com/app/mammoth-for-mastodon/id1667573899)
 * [Mastoot](https://apps.apple.com/us/app/mastoot/id1501485410)
 * [Metatext](https://apps.apple.com/us/app/metatext/id1523996615) - nierozwijany od listopada 2022 r.
 * [MissRirica](https://apps.apple.com/app/missririca/id1659214999) - Misskey, Calckey
-* [Mona for Mastodon](https://apps.apple.com/app/id1659154653)
+* [Mona 27 for Mastodon](https://apps.apple.com/us/app/mona-27-for-mastodon/id6755672518)
 * [Pixelix](https://apps.apple.com/us/app/pixelix-a-pixelfed-client/id6743839819) - Pixelfed
 * [Radiant for Mastodon](https://apps.apple.com/us/app/radiant-for-mastodon/id6444323022)
 * [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey
 * [Toot!](https://apps.apple.com/app/toot/id1229021451?ls=1)
-* [trunks](https://testflight.apple.com/join/g8J05VSB) - beta
+* [trunks](https://apps.apple.com/us/app/trunks-for-mastodon/id6444749479)
 * [Tusker](https://apps.apple.com/us/app/tusker/id1498334597)
 * [Impressia for Pixelfed](https://apps.apple.com/pl/app/impressia-for-pixelfed/id1663543216) - Pixelfed
 * [Woolly](https://apps.apple.com/us/app/woolly-for-mastodon/id6444360628)
