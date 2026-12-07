@@ -52,8 +52,6 @@ https://bobiko.blog/2022/12/wlasny-mastodon-cache-i-optymalizacja/
 
 https://bobiko.blog/2022/12/wlasny-mastodon-podsumowanie/
 
-https://courtney.codes/posts/hosting-a-mastodon-instance/
-
 https://hub.sunny.garden/2023/06/28/what-does-authorized_fetch-actually-do/
 
 https://josh.is-cool.dev/running-a-mastodon-instance-entirely-free-forever/
