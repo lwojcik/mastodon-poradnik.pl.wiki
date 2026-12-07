@@ -7,6 +7,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Elk](https://elk.zone/)
 * [Mangan dla Mastodon i Pleroma](https://dub.sh/mangan)
 * [MastoDeck](https://mastodeck.com/)
+* [Masto, Don't!](https://masto-dont.com/)
 * [MastoPlus](https://mastoplus.com/)
 * [Phanpy](https://phanpy.social/)
 * [Semaphore](https://semaphore.social/)
