@@ -66,8 +66,6 @@ https://writer.oliphant.social/oliphant/the-oliphant-social-blocklist
 
 https://tenforward.blog/a-guide-to-moderating-in-the-fediverse-the-basics/
 
-https://wirebird.com/artiblocks/defining-secondhand-smoke
-
 https://nivenly.org/docs/papers/fsep/
 
 https://tweaking.thebad.space/
