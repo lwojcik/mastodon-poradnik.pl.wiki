@@ -120,10 +120,6 @@ https://paulstamatiou.com/mastodon/
 
 https://toot.cat/@arjache/109633249015910861
 
-https://chriswere.wales/links#mastodon
-
-https://sethgoldstein.me/fediverse-resources/
-
 https://glitch.com/~mastodon-embeds
 
 https://cathode.church/fedi-scraper-counter.html
