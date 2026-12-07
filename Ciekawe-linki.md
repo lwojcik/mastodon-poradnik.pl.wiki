@@ -112,8 +112,6 @@ https://www.hughrundle.net/home-invasion/
 
 https://communitywiki.org/trunk/
 
-https://podryban.eu/2023/01/04/dodaj-alt-do-grafiki-prosze/
-
 https://swiatczytnikow.pl/swiat-czytnikow-jest-na-mastodonie/
 
 https://www.tbray.org/ongoing/When/202x/2022/12/30/Mastodon-Privacy-and-Search
