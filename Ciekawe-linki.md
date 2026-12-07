@@ -130,8 +130,6 @@ https://fedi.garden/
 
 https://carlschwan.eu/2020/12/29/adding-comments-to-your-static-blog-with-mastodon/
 
-https://radiofreefedi.net/
-
 https://docs.google.com/spreadsheets/d/1De5KRwqMIdwEryfoeBLARgxF7QgKkeOQBCilKuIdAXE/edit#gid=0 - porównanie funkcji różnych klientów Mastodona
 
 https://github.com/emilebosch/awesome-fediverse
