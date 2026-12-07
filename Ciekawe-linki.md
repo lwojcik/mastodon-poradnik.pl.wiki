@@ -120,8 +120,6 @@ https://paulstamatiou.com/mastodon/
 
 https://toot.cat/@arjache/109633249015910861
 
-https://glitch.com/~mastodon-embeds
-
 https://cathode.church/fedi-scraper-counter.html
 
 https://cdevroe.com/2023/01/24/help-mastodon
@@ -133,8 +131,6 @@ https://fedi.garden/
 https://carlschwan.eu/2020/12/29/adding-comments-to-your-static-blog-with-mastodon/
 
 https://radiofreefedi.net/
-
-https://botsin.space/@PleaseCaption
 
 https://docs.google.com/spreadsheets/d/1De5KRwqMIdwEryfoeBLARgxF7QgKkeOQBCilKuIdAXE/edit#gid=0 - porównanie funkcji różnych klientów Mastodona
 
