@@ -102,8 +102,6 @@ https://mastodon.art/@Curator/109279035107793247
 
 https://lisawilliams.github.io/lisa/tech/2022/11/28/mastodon-101-for-journalists.html
 
-https://tweesecake.social/@weirdwriter/109954577373077828
-
 https://medium.com/@davidslifka_86286/what-the-mastodon-ecosystem-needs-to-scale-cb845f30cfe8
 
 https://mastodon.surazal.net/@zalasur/109948661251053450
