@@ -21,11 +21,8 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 
 * [Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - oficjalna
 * [Dhaaga](https://suvam.io/dhaaga)
-* [Fedilab](https://play.google.com/store/apps/details?id=app.fedilab.android)
 * [Focus for Mastodon](https://play.google.com/store/apps/details?id=allen.town.focus.mastodon)
 * [Fread](https://fread.xyz/)
-* [Jerboa for Lemmy](https://play.google.com/store/apps/details?id=com.jerboa) - Lemmy
-* [Mastify](https://play.google.com/store/apps/details?id=com.github.whitescent.mastify)
 * [MissRirica](https://play.google.com/store/apps/details?id=space.riinswork.missririca) - Misskey, Calckey
 * [Moshidon for Mastodon](https://play.google.com/store/apps/details?id=org.joinmastodon.android.moshinda)
 * [Pachli](https://play.google.com/store/apps/details?id=app.pachli)
@@ -33,7 +30,6 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Pixelix](https://play.google.com/store/apps/details?id=com.daniebeler.pfpixelix) - Pixelfed
 * [Rodent - A Client for Mastodon](https://play.google.com/store/apps/details?id=social.rodent)
 * [Subway Tooter](https://play.google.com/store/apps/details?id=jp.juggler.subwaytooter)
-* [tooot](https://play.google.com/store/apps/details?id=com.xmflsct.app.tooot)
 * [trunks](https://play.google.com/store/apps/details?id=com.decad3nce.trunks)
 * [Tusky for Mastodon](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky) - działa także z Pixelfedem i pewnie wszystkim innym, co implementuje API zgodne z Mastodonem 
 * [Tusky Nighly](https://play.google.com/store/apps/details?id=com.keylesspalace.tusky.test) - wersja testowa, umożliwia wczesny dostęp do nowych funkcji, ale może być niestabilna
