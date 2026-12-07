@@ -72,4 +72,4 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Sora](https://mszpro.com/sorasns/) - Mastodon, Bluesky, Firefish, Misskey - macOS
 * [TheDesk](https://thedesk.top/en/) - Windows, Linux, macOS
 * [Tuba](https://github.com/GeopJr/Tuba) - Linux
-* [Whalebird](https://whalebird.social/en/desktop/contents) - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
+* [Whalebird](https://whalebird.social/ - Windows, Linux, macOS - Mastodon, Pleroma, Misskey
