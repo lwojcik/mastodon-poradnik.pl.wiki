@@ -16,3 +16,4 @@ Alfabetyczna lista linków do polecanych polskich serwerów fediwersum (Mastodon
 ## Inne projekty fediwersum
 
 * [szmer.info](https://szmer.info) - Lemmy
+* [wydarzenia.phub.pl](https://wydarzenia.phub.pl/) - Mobilizon
