@@ -22,11 +22,7 @@ https://www.youtube.com/watch?v=-RMIpjjdiwA
 
 ## Poradniki / tutoriale (anglojęzyczne)
 
-https://sethgoldstein.me/fediverse-resources/
-
 https://famichiki.jp/@stopthatgirl7/109640914870681822
-
-https://info.mstdn.games/
 
 https://controlaltdelete.technology/articles/the-mastodons-guide-to-the-fediverse.html
 
