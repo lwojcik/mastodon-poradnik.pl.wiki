@@ -2,7 +2,7 @@ Tutaj znajdują się różne luźne zasoby, które z jakiegoś powodu nie weszł
 
 ## Lista stron
 
-* [Aplikacje klienckie](https://github.com/lwojcik/Mastodon-Poradnik/wiki/Aplikacje-klienckie) - lista aplikacji obsługujących Mastodona na różnych platformach
+* [Aplikacje klienckie](https://github.com/lwojcik/Mastodon-Poradnik/wiki/Aplikacje-klienckie) - lista aplikacji umożliwiających używanie Mastodona na różnych platformach (smartfony, komputery, smartwatche, itp.)
 * [Ciekawe linki](https://github.com/lwojcik/Mastodon-Poradnik/wiki/Ciekawe-linki) - nieposortowana baza różnych rzeczy związanych z Mastodonem i fediwersum
 * [Narzędzia](https://github.com/lwojcik/Mastodon-Poradnik/wiki/Narz%C4%99dzia) - zewnętrzne aplikacje i ciekawe boty dostarczające użyteczne funkcje 
 * [Polskie serwery fedi](https://github.com/lwojcik/Mastodon-Poradnik/wiki/Polskie-serwery-fedi) - linki do polskich instancji różnych projektów związanych z fediwersum (nie tylko Mastodon)
