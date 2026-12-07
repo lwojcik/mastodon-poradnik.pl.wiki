@@ -10,7 +10,7 @@ Lista aplikacji dla Mastodona dostępna jest także na [oficjalnej stronie proje
 * [Masto, Don't!](https://masto-dont.com/)
 * [MastoPlus](https://mastoplus.com/)
 * [Phanpy](https://phanpy.social/)
-* [Semaphore](https://semaphore.social/)
+* [Semaphore](https://semaphore-social.vercel.app/)
 * [Sengi](https://nicolasconstant.github.io/sengi/) - Mastodon, Pleroma
 * [Statuzer](https://statuzer.com/)
 * [TheDesk](https://app.thedesk.top/)
